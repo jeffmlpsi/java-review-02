@@ -1,20 +1,13 @@
 README.md
 
 Required:
-1. **Create the Java project from the command line** (no build tools, manual compile & run).
-2. **Create the Java project using Gradle** (basic Gradle setup and build).
+1. **In a new folder create a git repo in folder ex09**
 
-If you use VS Code, do 3 and  4:
-3. **Create the Java project in VSCode** (manually or via project templates).
-4. **Create the Java project in VSCode using the Gradle plugin** (integrated build and run).
-If you use IntelliJ do 5 and 6
-5. **Create the Java project using IntelliJ IDEA** (standard Java project).
-6. **Create the Java project as a Gradle project in IntelliJ IDEA** (integrated Gradle support).
-If you use a different environment, do 7 and 8
-7. **Create the Java project using your environment** (standard Java project).
-8. **Create the Java project as a Gradle project in using your environment** (integrated Gradle support).
+2. **Create a remote repo in GitHub. Set the git remote for folder ex09 to this GutHub repo** 
 
-**Your two of your projects can use this code**
+3. **Create the Java project in folder ex09 using Gradle** 
+
+4. **Your revise the App.java file to add SayHi**
 Filename: `ex09.java`
     ```java
     public class Ex09 {
@@ -26,21 +19,13 @@ Filename: `ex09.java`
        }
     }
     ```
+5. **Add a test method for SayHi in AppTest.java**
 
-**Command compile**
-    ```bash
-    javac ex09.java
-    ```
-**Command line run**
-    ```bash
-    java ex09.java
-    ```
+6. **Once you know your Java project is running, push it to the remote GitHub repo**
 
-**Gradle**
-    gradle init --type java-application
-        #fill in gradle options
-    gradle build
-    replace the code gradle generate for the app with class Ex09
-    replace the test code grade generates with a simple test case that calls Ex09 - SayHi
+7. **What to turn in:**
+        a. **a screen shot of your java programming running**
+        b. **a screen shot of a successful run of the test program**
+        c. **The url to your github repo**
 
 
